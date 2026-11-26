@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5F2000B7-4C4F-41AC-9300-1D0437D03214}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>UAD.UI.Class1</StartupObject>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>UAD.UI</RootNamespace>
+    <AssemblyName>UAD.UI</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="SolidWorks.Interop.sldworks">
+      <HintPath>C:\Program Files\SOLIDWORKS Corp\SOLIDWORKS\api\redist\SolidWorks.Interop.sldworks.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="SolidWorks.Interop.swconst">
+      <HintPath>C:\Program Files\SOLIDWORKS Corp\SOLIDWORKS\api\redist\SolidWorks.Interop.swconst.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Controls\FileBrowserControl.cs" />
+    <Compile Include="Controls\PreviewControl.cs" />
+    <Compile Include="Forms\ImportForm.cs" />
+    <Compile Include="Forms\AutoClosingMessageBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SettingsForm.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ViewModels\MainViewModel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\UAD.Core\UAD.Core.csproj">
+      <Project>{2b8adb52-db1d-422a-9bb7-68555b636a46}</Project>
+      <Name>UAD.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.Dimension\UAD.Dimension.csproj">
+      <Project>{edfe2bef-5cd3-4ed9-b780-88e62c5c7c63}</Project>
+      <Name>UAD.Dimension</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.Drawing\UAD.Drawing.csproj">
+      <Project>{43cbee3e-646f-4d84-a1e2-a123cf469316}</Project>
+      <Name>UAD.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.Export\UAD.Export.csproj">
+      <Project>{50849ab4-fe0b-470a-8138-232ac5e64326}</Project>
+      <Name>UAD.Export</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.Geometry\UAD.Geometry.csproj">
+      <Project>{b134b00e-7e52-48c8-a8e4-f3a110fbc25f}</Project>
+      <Name>UAD.Geometry</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.Input\UAD.Input.csproj">
+      <Project>{1df420dd-3b49-4d05-950f-9f1e65aa09d5}</Project>
+      <Name>UAD.Input</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.JIS\UAD.JIS.csproj">
+      <Project>{a1829651-d66b-4277-b4f2-42568a1d862b}</Project>
+      <Name>UAD.JIS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UAD.Recognition\UAD.Recognition.csproj">
+      <Project>{c17d2f0d-1cf5-4dec-80f6-b5657456f71e}</Project>
+      <Name>UAD.Recognition</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Resources\Icons\" />
+    <Folder Include="Resources\Images\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

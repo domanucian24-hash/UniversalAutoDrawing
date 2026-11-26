@@ -1,0 +1,28 @@
+# Visual Studio / .NET Framework
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]ny[Cc]pu/
+TestResults/
+*.log
+*.tmp
+*.bak
+~$*
+
+# Local staging/output folders from builds & tests
+staging-*/
+DWG/
+PDF/
+STEP References/
+
+# NuGet / Packages
+packages/
+*.nupkg

@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="UAD.Core/UAD.Core.csproj" Id="2b8adb52-db1d-422a-9bb7-68555b636a46" />
+  <Project Path="UAD.Dimension/UAD.Dimension.csproj" Id="edfe2bef-5cd3-4ed9-b780-88e62c5c7c63" />
+  <Project Path="UAD.Drawing/UAD.Drawing.csproj" Id="43cbee3e-646f-4d84-a1e2-a123cf469316" />
+  <Project Path="UAD.Export/UAD.Export.csproj" Id="50849ab4-fe0b-470a-8138-232ac5e64326" />
+  <Project Path="UAD.Geometry/UAD.Geometry.csproj" Id="b134b00e-7e52-48c8-a8e4-f3a110fbc25f" />
+  <Project Path="UAD.Input/UAD.Input.csproj" Id="1df420dd-3b49-4d05-950f-9f1e65aa09d5" />
+  <Project Path="UAD.JIS/UAD.JIS.csproj" Id="a1829651-d66b-4277-b4f2-42568a1d862b" />
+  <Project Path="UAD.Recognition/UAD.Recognition.csproj" Id="c17d2f0d-1cf5-4dec-80f6-b5657456f71e" />
+  <Project Path="UAD.Test/UAD.Test.csproj" Id="3029d1cc-4444-406d-ba78-3333fa3b3e68" />
+  <Project Path="UAD.UI/UAD.UI.csproj" Id="5f2000b7-4c4f-41ac-9300-1d0437d03214" />
+</Solution>
